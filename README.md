@@ -5,8 +5,8 @@
 </picture>
 </p>
 
-I build **AI pipelines, agent workflows and tools for AI coding agents**, and I ship games.
-Molecular Biology and Genetics graduate from METU, with a bioinformatics internship at Bilkent University's Yazar Lab (Python and R).
+I build **AI pipelines, agent workflows and tools for AI coding agents**, and I ship games.<br>
+Molecular Biology and Genetics graduate from METU, with a bioinformatics internship at Bilkent University's Yazar Lab (Python and R).<br>
 **Open to freelance and full-time work.**
 
 [Portfolio](https://ayberkuzun.dev) · [Email](mailto:aayberkuzun@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmet-ayberk-uzun-40b06a296/) · [itch.io](https://aayberku.itch.io/)
