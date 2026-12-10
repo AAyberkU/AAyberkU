@@ -16,6 +16,18 @@ Molecular Biology and Genetics graduate from METU, with a bioinformatics interns
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/AAyberkU/FirstBrain"><img src="assets/firstbrain.webp" alt="FirstBrain's SessionStart hook giving a new agent session its continuity context from a Markdown vault" width="100%"></a>
+      <br><b><a href="https://github.com/AAyberkU/FirstBrain">FirstBrain</a></b>
+      <br>Long-term memory for AI coding agents: every session is summarized into a local Markdown vault and recalled at the next start.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AAyberkU/rigsem"><img src="assets/rigsem.webp" alt="rigsem queuing a third parallel job until CPU is free, then planning the next run from measured history" width="100%"></a>
+      <br><b><a href="https://github.com/AAyberkU/rigsem">rigsem</a></b>
+      <br>A local resource semaphore for AI agents running in parallel: heavy jobs reserve CPU, RAM and VRAM, queue when the PC is full, and learn their real usage.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/AAyberkU/video-watch"><img src="assets/video-watch.webp" alt="video-watch extracting a transcript, sound labels and a frame from a film" width="100%"></a>
       <br><b><a href="https://github.com/AAyberkU/video-watch">video-watch</a></b>
       <br>Lets AI coding agents watch videos locally: transcript, sound map and key frames from YouTube, TikTok, X or local files.
@@ -28,8 +40,6 @@ Molecular Biology and Genetics graduate from METU, with a bioinformatics interns
   </tr>
 </table>
 
-- **[FirstBrain](https://github.com/AAyberkU/FirstBrain)**: a local, Markdown-first memory runtime for coding agents (Claude Code, experimental Kilo adapter). Session memory is saved automatically into a plain Markdown vault, with a daily knowledge compile, Git checkpoints and a journaled updater with byte-exact rollback. CI on Windows, macOS and Linux. Node.js, no dependencies, MIT.
-- **[rigsem](https://github.com/AAyberkU/rigsem)**: a local resource semaphore for AI agents running in parallel. Heavy jobs reserve CPU, RAM and VRAM, wait in a queue when the PC is full, and learn their real usage. Rust.
 - **[SkipIntro](https://www.youtube.com/@skipintrogaming)**: co-founder of a studio that turns new Steam games into short videos with an automated pipeline. Python, ffmpeg, yt-dlp.
 
 ## Games
