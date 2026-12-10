@@ -59,7 +59,7 @@ Molecular Biology and Genetics graduate from METU, with a bioinformatics interns
   </tr>
 </table>
 
-- **[Project Extinguisher](https://ayberkuzun.dev/project-extinguisher/)**: a hex puzzle game, from a game jam to the web. [Web version](https://github.com/AAyberkU/ProjectExtinguisherWeb) in TypeScript and Pixi.js, [jam build](https://github.com/AAyberkU/ProjectExtinguisher) in Unity.
+- **[Project Extinguisher](https://ayberkuzun.dev/project-extinguisher/)**: a hex puzzle game, from a game jam to the web. Web version in TypeScript and Pixi.js, jam build in Unity.
 
 ## Stack
 
